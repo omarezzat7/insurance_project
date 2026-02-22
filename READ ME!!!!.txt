@@ -1,0 +1,34 @@
+Insurance Charges Dataset Overview:
+
+Concise tabular data linking personal and geographic attributes to medical insurance costs.
+Useful for exploratory analysis, segmentation, and predictive modeling of insurance charges.
+
+This dataset contains information on the relationship between personal attributes (age, gender, BMI, family size, smoking habits), geographic factors, and their impact on medical insurance charges.
+It can be used to study how these features influence insurance costs and develop predictive models for estimating healthcare expenses.
+
+Age: The insured person's age.
+Sex: Gender (male or female) of the insured.
+BMI (Body Mass Index): A measure of body fat based on height and weight.
+Children: The number of dependents covered.
+Smoker: Whether the insured is a smoker (yes or no).
+Region: The geographic area of coverage.
+Charges: The medical insurance costs incurred by the insured person.
+
+
+Quick usage: File format: CSV (or load into SQL table insurance_charges).
+
+
+Concise analysis of how personal and geographic attributes (age, sex, BMI, children, smoker, region) relate to medical insurance charges. The project contains five analysis files (Q1–Q5) that move from descriptive comparisons to regression and stratified robustness checks, and is intended to support both insight and simple predictive modeling.
+
+
+#Key insights:
+
+- Smokers have substantially higher mean charges than non-smokers: ≈ $32,050 vs $8,434 (overall).
+- BMI and smoking interact: average charges rise with BMI in both groups, but obese smokers show the steepest increase (example: ≈ $41,693 for obese smokers vs ≈ $8,873 for obese non-smokers).
+- Age correlates with BMI and obesity prevalence: the oldest category had the highest obesity rate (~61.5%), followed by teens and adults in this dataset.
+- Simple additive estimates (baseline + smoking premium) give useful point predictions (example case: 35-year-old female smoker, BMI 28 → ≈ $29,176), but these can be biased by confounding if the smoker premium is computed across heterogeneous subgroups.
+
+A summary image showing key patterns in the dataset has been included in the project folder:
+
+File name: Visualization chart.png
+This figure illustrates average charges for smokers vs non-smokers, charges by BMI category, and obesity prevalence by age group.
